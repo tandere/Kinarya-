@@ -37,6 +37,8 @@ const PORTFOLIO = {
       "1_jcrxpe_vPROaUrd2kyTgUjmT3ds-Ss5",
       "1FSs0iCs3KeXh4HhICCK3L2TnXrqQoiA-",
       "1MqOScBA7PQgj6GBEO3fbRaQN5Q7qIjkt",
+      "1HTsgsPhKncFW4oLiofOOH4CmnBATY2rN",
+      "19P2i6v12qidyKL5-BE7U6fA_JkrzfvXF",
       "1qgfG3pIrFikzJMQ_QBF34ikR4Z8nzePo"
     ]},
     { group: "VTuber Puppet", ids: [
@@ -60,17 +62,20 @@ const PORTFOLIO = {
       "1oWiX7CmuNpyYzqa-cUN9VlyP8OOTPrXq",
       "1nJwC-ibKtD0VezuBWU3R7uZbEq48FIbL",
       "1GM2_oVXsuXcW1pGmzpUhOKEOv1qCzIVa",
+      "1Na_GSJdndkTvohxNph3CDRquWUltwuzN",
       "19tUz8GsnrmzY28dPV-jP9VPvDAOQeGzM"
     ]},
     { group: "Overlay · Be Right Back", ids: [
       "1RLfrRH8AY4BRPvd6z33CcP6e-lKWwX3y",
       "1IHCTsLJoRVIEKYiNwALPa4B8ZTwaFVzo",
       "1iO29ZgdLdRlIh_pL2Odu2VGxJv-P1gaP",
+      "1Dm1HeVpxgHFpFiZwNH_pZHM-yVx-4n7p",
       "1ROzKQpHxBeNCmecZbWoCpKDVJGJ28gAQ"
     ]},
     { group: "Overlay · Stream End", ids: [
       "1-LsrFZBJKUzVxbo0zZ6BgrAeFivxlLxL",
       "1n8vHosMGhGBNB6nIjanxdDLLkrJUPBmT",
+      "1E4IQOVojlq57EdIpoyv9n_vpZYy9N2Wb",
       "18Yg08YPjcJ4iGA2075TxwztdfjQ7Hymg"
     ]},
     { group: "Overlay · Animation", ids: [
@@ -94,6 +99,9 @@ const PORTFOLIO = {
       "1dbHgKc71kOWNJh1E6-6MwDtx08Fbeyag",
       "1f2tRuwZloEcbkvTKKObUI1cZMRsIIKfY",
       "19GtuCUyXsrbFmI8gvWSsQ7rPJ38R83PZ",
+      "1SzgBoesD1EgXf6vTdgBVL-t6foDhZJo0",
+      "1UzveG77VYtNmAD5ynm3BV4KTjZYiHulO",
+      "1oFRzpqsaNRS4eTr6PBSZPC9sq_fQ5U2Y",
       "1bWZmNS1IKCg1WXMeMc0vHq0WYsA8OvHq"
     ]},
     { group: "Overlay · Boobs Overlays", ids: [
